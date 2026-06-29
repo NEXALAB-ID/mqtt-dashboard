@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NEXALAB MQTT Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mqtt/4.3.7/mqtt.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <header>
+    <h1>NEXALAB</h1>
+    <p>MQTT Real-Time Dashboard</p>
+  </header>
+
+  <main>
+    <div class="cards">
+      <div class="card">
+        <span class="label">Temperature</span>
+        <span class="value" id="temperature">--</span>
+        <span class="unit">°C</span>
+      </div>
+      <div class="card">
+        <span class="label">Humidity</span>
+        <span class="value" id="humidity">--</span>
+        <span class="unit">%</span>
+      </div>
+      <div class="status-bar">
+        <span id="status">Connecting...</span>
+      </div>
+    </div>
+
+    <div class="chart-container">
+      <canvas id="chart"></canvas>
+    </div>
+  </main>
+
+  <footer>
+    <p>Part of NEXALAB ID &nbsp;·&nbsp; Innovate | Build | Connect</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
